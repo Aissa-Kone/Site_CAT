@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>site CAT</title>
+  <meta name="description" content="C.A.T – Commerce Aliment Tangara : alimentation animale, produits vétérinaires, compléments minéraux, équipements d'élevage et accompagnement personnalisé à Bamako, Mali.">
+  <meta name="theme-color" content="#FFFE00">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/images/hero-farm.jpg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <!-- Sprite d'icônes SVG -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7.5"/><path d="M21 21l-4.5-4.5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 6.5-9 12.5-9 12.5S3 16.5 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 448 512"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 320 512"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 448 512"><path d="M448 209.91a210.06 210.06 0 0 1-122.77-39.25v178.72A162.55 162.55 0 1 1 185 188.31v89.89a74.62 74.62 0 1 0 52.23 71.18V0h88a121.18 121.18 0 0 0 1.86 22.17A122.18 122.18 0 0 0 381 102.39a121.43 121.43 0 0 0 67 20.14z"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
+  </svg>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#accueil" class="brand" aria-label="C.A.T – Retour à l'accueil">
+        <img src="assets/images/logo-cat.png" alt="Logo C.A.T – Commerce Aliment Tangara" width="1000" height="348">
+      </a>
+      <div class="header-actions">
+        <a href="#accueil" class="header-home" data-nav-home>Accueil</a>
+        <button type="button" class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="side-menu">
+          <span></span><span></span><span></span>
+        </button>
+        <a class="header-wa" href="https://wa.me/22370095353?text=Bonjour%20C.A.T%2C%20je%20souhaite%20des%20informations." target="_blank" rel="noopener" aria-label="Nous contacter sur WhatsApp">
+          <svg class="icon icon--solid" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu latéral -->
+  <div class="menu-overlay" id="menu-overlay"></div>
+  <aside class="side-menu" id="side-menu" aria-label="Menu principal" aria-hidden="true">
+    <div class="side-menu-head">
+      <span class="side-menu-title">MENU</span>
+      <button type="button" class="side-menu-close" id="menu-close" aria-label="Fermer le menu">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+    <nav aria-label="Navigation principale">
+      <ul class="side-menu-list">
+        <li><a href="#a-propos"><span>À propos</span></a></li>
+        <li><a href="#points-de-vente"><span>Nos points de ventes</span></a></li>
+        <li><a href="#produits"><span>Nos produits</span></a></li>
+        <li><a href="#services"><span>Nos services</span></a></li>
+        <li><a href="#conseils"><span>Conseils et actualités</span></a></li>
+        <li><a href="#galerie"><span>Galerie</span></a></li>
+        <li><a href="#contact"><span>Contact</span></a></li>
+      </ul>
+    </nav>
+    <div class="side-menu-foot">
+      <p>Une question ? Appelez-nous</p>
+      <a href="tel:+22370095353">70 09 53 53</a>
+    </div>
+  </aside>
+
+  <main id="contenu">
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="accueil" aria-label="Bienvenue chez C.A.T">
+      <img class="hero-bg" src="assets/images/hero-farm.jpg" alt="" aria-hidden="true" width="1548" height="1016" fetchpriority="high">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-search-wrap">
+          <form class="hero-search" id="search-form" role="search" autocomplete="off">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+            <label class="sr-only" for="search-input">Rechercher sur le site</label>
+            <input type="search" id="search-input" name="q" placeholder="Recherche..." role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list" aria-label="Rechercher un produit, un service, un point de vente">
+          </form>
+          <ul class="search-results" id="search-results" role="listbox" aria-label="Résultats de recherche" hidden></ul>
+        </div>
+
+        <div class="hero-content">
+          <h1>C.A.T, le partenaire de confiance</h1>
+          <p>Alimentation animale, produits vétérinaires, compléments minéraux, équipements d'élevage et accompagnement personnalisé. C.A.T, votre partenaire idéal pour la réussite de votre élevage.</p>
+          <div class="hero-actions">
+            <a href="#produits" class="btn btn-orange btn-hero">Découvrez nos produits</a>
+            <a href="tel:+22370095353" class="btn btn-yellow btn-hero">Contactez-nous</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== STATS ===== -->
+    <section class="stats" aria-label="C.A.T en chiffres">
+      <div class="container stats-grid">
+        <div class="stat">
+          <strong class="stat-value" data-count="5">5</strong>
+          <span>Points de ventes</span>
+        </div>
+        <div class="stat">
+          <strong class="stat-value">+</strong>
+          <span>Conseils et accompagnement</span>
+        </div>
+        <div class="stat">
+          <strong class="stat-value">08H-22H</strong>
+          <span>Du Lundi au Samedi</span>
+        </div>
+        <div class="stat">
+          <strong class="stat-value">08H-13H</strong>
+          <span>Dimanche</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== À PROPOS ===== -->
+    <section class="section apropos" id="a-propos" data-search="section" data-search-title="À propos" data-keywords="qui sommes-nous entreprise présentation Commerce Aliment Tangara histoire">
+      <div class="container apropos-grid">
+        <div class="apropos-media reveal">
+          <div class="slideshow" data-slideshow role="region" aria-roledescription="carrousel" aria-label="Nos produits en actualité">
+            <div class="slides">
+              <figure class="slide is-active" data-title="PAT Volaille" role="group" aria-roledescription="diapositive" aria-label="1 sur 7 : PAT Volaille">
+                <img src="assets/images/products/pat-volaille.jpg" alt="Sacs d'aliment PAT Volaille BOU-N'GANA pour poules" width="900" height="678" fetchpriority="high">
+                <figcaption class="slide-caption"><span class="slide-tag">Actualité</span> PAT Volaille</figcaption>
+              </figure>
+              <figure class="slide" data-title="PAT Embouche" role="group" aria-roledescription="diapositive" aria-label="2 sur 7 : PAT Embouche">
+                <img src="assets/images/products/pat-embouche.jpg" alt="Sacs d'aliment PAT Embouche pour bovins" width="900" height="678" loading="lazy">
+                <figcaption class="slide-caption"><span class="slide-tag">Actualité</span> PAT Embouche</figcaption>
+              </figure>
+              <figure class="slide" data-title="Mangeoire métallique démontable" role="group" aria-roledescription="diapositive" aria-label="3 sur 7 : Mangeoire métallique démontable">
+                <img src="assets/images/products/mangeoire-metallique.jpg" alt="Mangeoires métalliques démontables bleues" width="900" height="641" loading="lazy">
+                <figcaption class="slide-caption"><span class="slide-tag">Actualité</span> Mangeoire métallique démontable</figcaption>
+              </figure>
+              <figure class="slide" data-title="Mangeoire et abreuvoir pour poulet" role="group" aria-roledescription="diapositive" aria-label="4 sur 7 : Mangeoire et abreuvoir pour poulet">
+                <img src="assets/images/products/mangeoire-abreuvoir.png" alt="Mangeoires et abreuvoirs rouges pour poulet" width="900" height="675" loading="lazy">
+                <figcaption class="slide-caption"><span class="slide-tag">Actualité</span> Mangeoire et abreuvoir pour poulet</figcaption>
+              </figure>
+              <figure class="slide" data-title="Médicaments pour animaux" role="group" aria-roledescription="diapositive" aria-label="5 sur 7 : Médicaments pour animaux">
+                <img src="assets/images/products/medicaments.png" alt="Produits vétérinaires et médicaments pour animaux" width="900" height="1601" loading="lazy">
+                <figcaption class="slide-caption"><span class="slide-tag">Actualité</span> Médicaments pour animaux</figcaption>
+              </figure>
+              <figure class="slide" data-title="Sel minéral" role="group" aria-roledescription="diapositive" aria-label="6 sur 7 : Sel minéral">
+                <img src="assets/images/products/sel-mineral.png" alt="Blocs de sel minéral pour animaux d'élevage" width="900" height="810" loading="lazy">
+                <figcaption class="slide-caption"><span class="slide-tag">Actualité</span> Sel minéral</figcaption>
+              </figure>
+              <figure class="slide" data-title="Aliment pour bovins" role="group" aria-roledescription="diapositive" aria-label="7 sur 7 : Aliment pour bovins">
+                <img src="assets/images/products/bovins-aliment.png" alt="Bovins s'alimentant à l'auge avec de l'aliment C.A.T" width="900" height="1175" loading="lazy">
+                <figcaption class="slide-caption"><span class="slide-tag">Actualité</span> Aliment pour bovins</figcaption>
+              </figure>
+            </div>
+            <button type="button" class="slide-nav slide-nav--prev" aria-label="Produit précédent">
+              <svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg>
+            </button>
+            <button type="button" class="slide-nav slide-nav--next" aria-label="Produit suivant">
+              <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg>
+            </button>
+            <div class="slide-dots" aria-label="Choisir un produit"></div>
+          </div>
+          <img class="apropos-accent" src="assets/images/apropos-elevage.jpg" alt="Élevage de poulets dans une ferme accompagnée par C.A.T" width="1153" height="742" loading="lazy">
+        </div>
+
+        <div class="apropos-text reveal">
+          <span class="pill pill-yellow">Qui sommes-nous ?</span>
+          <h2>C.A.T, au service des éleveurs</h2>
+          <p><strong>C.A.T : Commerce Aliment Tangaraka</strong> est une entreprise malienne spécialisée dans la fabrication et la fourniture d'aliments pour animaux, de produits vétérinaires, de compléments et d'équipements d'élevage.</p>
+          <p>Nous accompagnons les éleveurs au quotidien pour des élevages plus performants.</p>
+          <a href="#services" class="btn btn-outline">En savoir plus...</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== NOS POINTS DE VENTE ===== -->
+    <section class="section stores" id="points-de-vente" data-search="section" data-search-title="Nos points de ventes" data-keywords="magasins boutiques adresses Bamako localisation">
+      <div class="container">
+        <div class="section-head">
+          <h2>Nos points de ventes</h2>
+          <p class="subtitle">Retrouvez C.A.T près de chez vous à Bamako.</p>
+        </div>
+
+        <div class="stores-grid" data-stagger>
+          <article class="store-card reveal" data-search="store" data-keywords="magasin boutique Niamana Bamako">
+            <div class="store-media">
+              <img src="assets/images/stores/niamana.jpg" alt="Boutique C.A.T de Niamana à Bamako" width="900" height="1200" loading="lazy">
+            </div>
+            <div class="store-body">
+              <h3>Niamana</h3>
+              <p class="store-address">
+                <a href="https://maps.app.goo.gl/CC541aAXVpHyRP2F8?g_st=iw" target="_blank" rel="noopener" aria-label="Voir l'emplacement du magasin de Niamana sur Google Maps">
+                  <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+                </a>
+                <span>Près de l'ancien garage</span>
+              </p>
+              <p class="store-phone">Numéro de téléphone et WhatsApp :<br><a href="tel:+22370095353">70 09 53 53</a></p>
+              <p class="store-hours"><strong>Ouvert 7j/7</strong><br>Lun – Sam : 08H – 22H<br>Dim : 08H – 13H</p>
+              <a class="store-btn" href="https://maps.app.goo.gl/CC541aAXVpHyRP2F8?g_st=iw" target="_blank" rel="noopener">Cliquez ici pour démarrer</a>
+            </div>
+          </article>
+
+          <article class="store-card reveal" data-search="store" data-keywords="magasin boutique Faladjè Bamako">
+            <div class="store-media">
+              <img src="assets/images/stores/faladje.jpg" alt="Boutique C.A.T de Faladjè à Bamako" width="900" height="928" loading="lazy">
+            </div>
+            <div class="store-body">
+              <h3>Faladjè</h3>
+              <p class="store-address">
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Faladj%C3%A8%2C%20Bamako%2C%20Mali" target="_blank" rel="noopener" aria-label="Voir l'emplacement du magasin de Faladjè sur Google Maps">
+                  <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+                </a>
+                <span>Près de l'ancien garage</span>
+              </p>
+              <p class="store-phone">Numéro de téléphone et WhatsApp :<br><a href="tel:+22370095353">70 09 53 53</a></p>
+              <p class="store-hours"><strong>Ouvert 7j/7</strong><br>Lun – Sam : 08H – 22H<br>Dim : 08H – 13H</p>
+              <a class="store-btn" href="https://wa.me/22370095353?text=Bonjour%20C.A.T%2C%20je%20souhaite%20des%20informations%20sur%20votre%20point%20de%20vente%20de%20Faladj%C3%A8." target="_blank" rel="noopener">Cliquez ici pour démarrer</a>
+            </div>
+          </article>
+
+          <article class="store-card reveal" data-search="store" data-keywords="magasin boutique Sabalibougou Courani Bamako">
+            <div class="store-media">
+              <img src="assets/images/stores/sabalibougou-courani.jpg" alt="Boutique C.A.T de Sabalibougou-Courani à Bamako" width="900" height="675" loading="lazy">
+            </div>
+            <div class="store-body">
+              <h3>Sabalibougou-Courani</h3>
+              <p class="store-address">
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Sabalibougou-Courani%2C%20Bamako%2C%20Mali" target="_blank" rel="noopener" aria-label="Voir l'emplacement du magasin de Sabalibougou-Courani sur Google Maps">
+                  <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+                </a>
+                <span>En face de la mairie</span>
+              </p>
+              <p class="store-phone">Numéro de téléphone et WhatsApp :<br><a href="tel:+22370095353">70 09 53 53</a></p>
+              <p class="store-hours"><strong>Ouvert 7j/7</strong><br>Lun – Sam : 08H – 22H<br>Dim : 08H – 13H</p>
+              <a class="store-btn" href="https://wa.me/22370095353?text=Bonjour%20C.A.T%2C%20je%20souhaite%20des%20informations%20sur%20votre%20point%20de%20vente%20de%20Sabalibougou-Courani." target="_blank" rel="noopener">Cliquez ici pour démarrer</a>
+            </div>
+          </article>
+
+          <article class="store-card reveal" data-search="store" data-keywords="magasin boutique Missabougou Bamako">
+            <div class="store-media">
+              <img src="assets/images/stores/missabougou.jpg" alt="Boutique C.A.T de Missabougou à Bamako" width="900" height="954" loading="lazy">
+            </div>
+            <div class="store-body">
+              <h3>Missabougou</h3>
+              <p class="store-address">
+                <a href="https://maps.app.goo.gl/3fZb7AiW7v17Yy8u6?g_st=iw" target="_blank" rel="noopener" aria-label="Voir l'emplacement du magasin de Missabougou sur Google Maps">
+                  <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+                </a>
+                <span>Non loin du 3ème pont</span>
+              </p>
+              <p class="store-phone">Numéro de téléphone et WhatsApp :<br><a href="tel:+22370095353">70 09 53 53</a></p>
+              <p class="store-hours"><strong>Ouvert 7j/7</strong><br>Lun – Sam : 08H – 22H<br>Dim : 08H – 13H</p>
+              <a class="store-btn" href="https://maps.app.goo.gl/3fZb7AiW7v17Yy8u6?g_st=iw" target="_blank" rel="noopener">Cliquez ici pour démarrer</a>
+            </div>
+          </article>
+
+          <article class="store-card reveal" data-search="store" data-keywords="magasin boutique Yirimadjo Bamako">
+            <div class="store-media">
+              <img src="assets/images/stores/yirimadjo.jpg" alt="Boutique C.A.T de Yirimadjo à Bamako" width="900" height="938" loading="lazy">
+            </div>
+            <div class="store-body">
+              <h3>Yirimadjo</h3>
+              <p class="store-address">
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Yirimadjo%2C%20Bamako%2C%20Mali" target="_blank" rel="noopener" aria-label="Voir l'emplacement du magasin de Yirimadjo sur Google Maps">
+                  <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+                </a>
+                <span>Non loin du marché</span>
+              </p>
+              <p class="store-phone">Numéro de téléphone et WhatsApp :<br><a href="tel:+22370095353">70 09 53 53</a></p>
+              <p class="store-hours"><strong>Ouvert 7j/7</strong><br>Lun – Sam : 08H – 22H<br>Dim : 08H – 13H</p>
+              <a class="store-btn" href="https://wa.me/22370095353?text=Bonjour%20C.A.T%2C%20je%20souhaite%20des%20informations%20sur%20votre%20point%20de%20vente%20de%20Yirimadjo." target="_blank" rel="noopener">Cliquez ici pour démarrer</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== NOS PRODUITS ===== -->
+    <section class="section produits" id="produits" data-search="section" data-search-title="Nos produits" data-keywords="alimentation animale produits vétérinaires équipements d'élevage compléments minéraux">
+      <div class="container">
+        <div class="section-head">
+          <h2>Nos produits</h2>
+          <p class="subtitle">Des aliments, des produits vétérinaires et des équipements pour la santé et la performance de votre élevage.</p>
+        </div>
+
+         <div class="products-grid" data-stagger>
+          <article class="product-card reveal" data-search="product" data-keywords="aliment volaille poulet poule pondeuse BOU-N'GANA">
+            <div class="product-media">
+              <img src="assets/images/products/pat-volaille.jpg" alt="Sacs d'aliment PAT Volaille pour poules" width="900" height="678" loading="lazy">
+            </div>
+            <h3>PAT Volaille</h3>
+            <p>Formule équilibrée adaptée aux besoins nutritionnels des volailles.</p>
+          </article>
+          <article class="product-card reveal" data-search="product" data-keywords="aliment bétail bovins embouche PAT-B">
+            <div class="product-media">
+              <img src="assets/images/products/pat-embouche.jpg" alt="Sacs d'aliment PAT Embouche pour bovins" width="900" height="678" loading="lazy">
+            </div>
+            <h3>PAT Embouche</h3>
+            <p>Aliment complet bétail formulé pour la performance de votre élevage.</p>
+          </article>
+          <article class="product-card reveal" data-search="product" data-keywords="mangeoire métallique cage case équipement">
+            <div class="product-media">
+              <img src="assets/images/products/mangeoire-metallique.jpg" alt="Mangeoires métalliques démontables bleues" width="900" height="641" loading="lazy">
+            </div>
+            <h3>Mangeoire métallique démontable</h3>
+            <p>Mangeoires métalliques démontables, simples, robustes et durables pour tous types de bétail.</p>
+          </article>
+          <article class="product-card reveal" data-search="product" data-keywords="mangeoire abreuvoir poulet volaille équipement">
+            <div class="product-media">
+              <img src="assets/images/products/mangeoire-abreuvoir.png" alt="Mangeoires et abreuvoirs rouges pour poulet" width="900" height="675" loading="lazy">
+            </div>
+            <h3>Mangeoire et abreuvoir pour poulet</h3>
+            <p>Équipements pratiques pour l'alimentation et l'abreuvement de vos volailles.</p>
+          </article>
+          <article class="product-card reveal" data-search="product" data-keywords="médicaments vétérinaires santé traitement vaccin pharmacie">
+            <div class="product-media">
+              <img src="assets/images/products/medicaments.png" alt="Produits vétérinaires et médicaments pour animaux" width="900" height="1601" loading="lazy">
+            </div>
+            <h3>Médicaments pour animaux</h3>
+            <p>Produits vétérinaires pour la santé et le bien-être de vos animaux.</p>
+          </article>
+          <article class="product-card reveal" data-search="product" data-keywords="sel minéral complément minéraux pierre à lécher">
+            <div class="product-media">
+              <img src="assets/images/products/sel-mineral.png" alt="Blocs de sel minéral pour animaux" width="900" height="810" loading="lazy">
+            </div>
+            <h3>Sel minéral</h3>
+            <p>Compléments minéraux essentiels pour la croissance et la productivité de votre élevage.</p>
+          </article>
+          <article class="product-card reveal" data-search="product" data-keywords="aliment bovins bœufs vaches croissance">
+            <div class="product-media">
+              <img src="assets/images/products/bovins-aliment.png" alt="Bovins s'alimentant à l'auge" width="900" height="1175" loading="lazy">
+            </div>
+            <h3>Aliment pour bovins</h3>
+            <p>Aliment complet pour les bovins, pour une croissance saine et performante.</p>
+          </article>
+        </div>
+        <div class="categories-grid" data-stagger>
+          <article class="category-card reveal">
+            <img src="assets/images/products/alimentation-animal.png" alt="Bovins s'alimentant à l'auge" width="900" height="1175" loading="lazy">
+            <h3>Alimentation animale</h3>
+          </article>
+          <article class="category-card reveal">
+            <img src="assets/images/products/produit-veterinaires.jpeg" alt="Rayon de produits vétérinaires dans une boutique C.A.T" width="900" height="1601" loading="lazy">
+            <h3>Produits vétérinaires</h3>
+          </article>
+          <article class="category-card reveal">
+            <img src="assets/images/products/Mangeoires-métalliques-simples.png" alt="Mangeoires métalliques simples" width="900" height="641" loading="lazy">
+            <h3>Équipements d'élevage</h3>
+          </article>
+          <article class="category-card reveal">
+            <img src="assets/images/products/minéraux-calcaires.png" alt="Blocs de sel minéral pour animaux" width="900" height="810" loading="lazy">
+            <h3>Compléments et minéraux</h3>
+          </article>
+        </div>
+
+       
+      </div>
+    </section>
+    <!-- ===== NOS SERVICES ===== -->
+    <section class="section services" id="services" data-search="section" data-search-title="Nos services" data-keywords="accompagnement vétérinaire conseils formulation suivi livraison">
+      <div class="container">
+        <div class="section-head">
+          <h2>Nos services</h2>
+          <p class="subtitle">Un accompagnement complet, de la formulation à la livraison.</p>
+        </div>
+
+        <div class="services-grid" data-stagger>
+          <article class="service-card reveal" data-search="service" data-keywords="santé animale soins prévention vaccination vétérinaire">
+            <div class="service-media">
+              <img src="assets/images/services/services-veterinaires.jpg" alt="Vétérinaires de C.A.T examinant un veau" width="900" height="582" loading="lazy">
+            </div>
+            <h3>Services vétérinaires</h3>
+            <p>Suivi sanitaire, prévention et traitement pour vos animaux.</p>
+            <a href="#formulaire" class="btn btn-orange" data-prefill="Bonjour C.A.T, je suis intéressé(e) par votre service : Services vétérinaires.">Contactez-nous</a>
+          </article>
+
+          <article class="service-card reveal" data-search="service" data-keywords="conseils ration nutrition alimentation technicien">
+            <div class="service-media">
+              <img src="assets/images/services/conseils-elevage.jpg" alt="Technicien C.A.T donnant des conseils en élevage" width="700" height="1519" loading="lazy" style="object-position:center 30%">
+            </div>
+            <h3>Conseils en élevage</h3>
+            <p>Rations équilibrées pour améliorer la productivité de votre élevage.</p>
+            <a href="#formulaire" class="btn btn-orange" data-prefill="Bonjour C.A.T, je suis intéressé(e) par votre service : Conseils en élevage.">Contactez-nous</a>
+          </article>
+
+          <article class="service-card reveal" data-search="service" data-keywords="partenaire projet suivi accompagnement personnalisé">
+            <div class="service-media">
+              <img src="assets/images/services/accompagnement.jpg" alt="Agent C.A.T accompagnant un éleveur dans sa boutique" width="700" height="1519" loading="lazy" style="object-position:center 30%">
+            </div>
+            <h3>Accompagnement</h3>
+            <p>Un partenaire à vos côtés à chaque étape de votre projet.</p>
+            <a href="#formulaire" class="btn btn-orange" data-prefill="Bonjour C.A.T, je suis intéressé(e) par votre service : Accompagnement.">Contactez-nous</a>
+          </article>
+
+          <article class="service-card reveal" data-search="service" data-keywords="formulation aliments rations matières premières recette">
+            <div class="service-media">
+              <img src="assets/images/services/formulation-aliments.jpg" alt="Formulation d'aliments pour ruminants" width="700" height="1519" loading="lazy" style="object-position:center 45%">
+            </div>
+            <h3>Formulation d'aliments</h3>
+            <p>Formules sur mesure selon vos matières premières et vos besoins.</p>
+            <a href="#formulaire" class="btn btn-orange" data-prefill="Bonjour C.A.T, je suis intéressé(e) par votre service : Formulation d'aliments.">Contactez-nous</a>
+          </article>
+
+          <article class="service-card reveal" data-search="service" data-keywords="suivi élevage performances évaluation visite">
+            <div class="service-media">
+              <img src="assets/images/services/suivi-elevage.jpg" alt="Suivi d'élevage ovin lors d'une visite chez un client" width="700" height="1519" loading="lazy" style="object-position:center 55%">
+            </div>
+            <h3>Suivi d'élevage</h3>
+            <p>Évaluation régulière des performances et ajustements.</p>
+            <a href="#formulaire" class="btn btn-orange" data-prefill="Bonjour C.A.T, je suis intéressé(e) par votre service : Suivi d'élevage.">Contactez-nous</a>
+          </article>
+
+          <article class="service-card reveal" data-search="service" data-keywords="livraison transport commande rapidité sécurité">
+            <div class="service-media">
+              <img src="assets/images/services/livraison.jpg" alt="Camion C.A.T assurant la livraison des commandes" width="700" height="1519" loading="lazy" style="object-position:center 45%">
+            </div>
+            <h3>Livraison</h3>
+            <p>Livraison rapide et sécurisée de vos commandes.</p>
+            <a href="#formulaire" class="btn btn-orange" data-prefill="Bonjour C.A.T, je suis intéressé(e) par votre service : Livraison.">Contactez-nous</a>
+          </article>
+        </div>
+      </div>
+    </section>
+   
+    <!-- ===== CONSEILS ET ACTUALITÉS ===== -->
+    <section class="section conseils" id="conseils" data-search="section" data-search-title="Conseils et actualités" data-keywords="vidéos articles conseils actualités nouveautés">
+      <div class="container">
+        <div class="section-head">
+          <h2>Conseils et actualités</h2>
+          <p class="subtitle">Nos derniers articles pour vous accompagner.</p>
+        </div>
+
+        <div class="advice-grid" data-stagger>
+          <article class="video-card reveal" aria-label="Conseils élevage : vidéo pour les éleveurs">
+            <div class="video-frame" data-video>
+              <video preload="metadata" playsinline controlslist="nodownload" aria-label="Vidéo de conseils pour les éleveurs de poulet">
+                <source src="assets/videos/conseil.mp4" type="video/mp4">
+                Votre navigateur ne prend pas en charge la lecture de vidéos.
+              </video>
+              <button type="button" class="video-play" aria-label="Lire la vidéo : Conseils élevage">
+                <span class="video-play-ring"><svg class="icon icon--solid" aria-hidden="true"><use href="#i-play"/></svg></span>
+              </button>
+            </div>
+            <div class="video-body">
+              <div class="video-meta">
+                <span class="video-duration"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span data-duration>Vidéo</span></span>
+                <span class="pill pill-yellow">Conseils élevage</span>
+              </div>
+              <p class="video-desc">Ici vous trouverez tous les conseils dont vous avez besoin pour le bien-être de votre élevage.</p>
+              <div class="video-actions">
+                <button type="button" class="btn btn-outline btn-pill" data-play-video>Voir plus...</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="video-card reveal" aria-label="Nouveautés : vidéo des nouveaux arrivages de produits C.A.T">
+            <div class="video-frame" data-video>
+              <video preload="metadata" playsinline controlslist="nodownload" aria-label="Vidéo présentant les nouveaux arrivages de produits chez C.A.T">
+                <source src="assets/videos/actualite.mp4" type="video/mp4">
+                Votre navigateur ne prend pas en charge la lecture de vidéos.
+              </video>
+              <button type="button" class="video-play" aria-label="Lire la vidéo : Nouveautés">
+                <span class="video-play-ring"><svg class="icon icon--solid" aria-hidden="true"><use href="#i-play"/></svg></span>
+              </button>
+            </div>
+            <div class="video-body">
+              <div class="video-meta">
+                <span class="video-duration"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span data-duration>Vidéo</span></span>
+                <span class="pill pill-yellow">Nouveautés</span>
+              </div>
+              <p class="video-desc">Ici vous trouverez tous les nouveaux arrivages de produits disponibles chez C.A.T.</p>
+              <div class="video-actions">
+                <button type="button" class="btn btn-outline btn-pill" data-play-video>Voir plus...</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TÉMOIGNAGES ===== -->
+    <section class="section temoignages" id="temoignages" data-search="section" data-search-title="Témoignages" data-keywords="ils nous font confiance avis éleveurs vidéo">
+      <div class="container">
+        <div class="section-head">
+          <h2>Ils nous font confiance</h2>
+          <p class="subtitle">Témoignages d'éleveurs accompagnés par C.A.T.</p>
+        </div>
+
+        <div class="testimonials-grid" data-stagger>
+          <figure class="testimonial-card reveal">
+            <div class="testimonial-media" id="testimonial-video" data-video data-autoplay-muted>
+              <video preload="metadata" playsinline controlslist="nodownload" aria-label="Témoignage vidéo d'un vendeur de bétails">
+                <source src="assets/videos/temoingange2.mp4" type="video/mp4">
+                Votre navigateur ne prend pas en charge la lecture de vidéos.
+              </video>
+              <button type="button" class="video-play video-play--sm" aria-label="Lire la vidéo : témoignage d'un vendeur de bétails">
+                <span class="video-play-ring"><svg class="icon icon--solid" aria-hidden="true"><use href="#i-play"/></svg></span>
+              </button>
+            </div>
+            <figcaption class="testimonial-caption">Témoignage d'un éléveurs de bétails</figcaption>
+          </figure>
+
+          <figure class="testimonial-card reveal">
+            <div class="testimonial-media" id="testimonial-video" data-video data-autoplay-muted>
+              <video preload="metadata" playsinline controlslist="nodownload" aria-label="Témoignage vidéo d'un vendeur de bétails">
+                <source src="assets/videos/temongnage1.mp4" type="video/mp4">
+                Votre navigateur ne prend pas en charge la lecture de vidéos.
+              </video>
+              <button type="button" class="video-play video-play--sm" aria-label="Lire la vidéo : témoignage d'un vendeur de bétails">
+                <span class="video-play-ring"><svg class="icon icon--solid" aria-hidden="true"><use href="#i-play"/></svg></span>
+              </button>
+            </div>
+            <figcaption class="testimonial-caption">Témoignage d'un vendeur de bétails</figcaption>
+          </figure>
+
+          <figure class="testimonial-card reveal">
+            <div class="testimonial-media" id="testimonial-video" data-video data-autoplay-muted>
+              <video preload="metadata" playsinline controlslist="nodownload" aria-label="Témoignage vidéo d'un vendeur de bétails">
+                <source src="assets/videos/temoignage.mp4" type="video/mp4">
+                Votre navigateur ne prend pas en charge la lecture de vidéos.
+              </video>
+              <button type="button" class="video-play video-play--sm" aria-label="Lire la vidéo : témoignage d'un vendeur de bétails">
+                <span class="video-play-ring"><svg class="icon icon--solid" aria-hidden="true"><use href="#i-play"/></svg></span>
+              </button>
+            </div>
+            <figcaption class="testimonial-caption">Témoignage d'un éléveurs de poulets</figcaption>
+          </figure>
+        </div>
+
+        <div class="testimonials-actions">
+          <button type="button" class="btn btn-outline btn-pill" id="testimonials-more">Voir plus...</button>
+        </div>
+      </div>
+    </section>
+    <!-- ===== GALERIE ===== -->
+    <section class="section galerie" id="galerie" data-search="section" data-search-title="Notre galerie" data-keywords="photos images produits magasins activités">
+      <div class="container">
+        <div class="section-head">
+          <h2>Notre galerie</h2>
+          <p class="subtitle">Quelques images de nos produits, magasins et activités.</p>
+        </div>
+
+        <div class="gallery-mosaic" data-stagger>
+          <button type="button" class="gallery-item gallery-item--tall-left reveal" data-gallery data-caption="Mangeoires et abreuvoirs pour poulet" aria-label="Agrandir l'image : Mangeoires et abreuvoirs pour poulet">
+            <img src="assets/images/gallery/galerie-02.png" alt="Mangeoires et abreuvoirs rouges pour poulet" width="900" height="675" loading="lazy">
+            <span class="gallery-zoom" aria-hidden="true"><svg class="icon"><use href="#i-search"/></svg></span>
+          </button>
+          <button type="button" class="gallery-item gallery-item--top-a reveal" data-gallery data-caption="Aliment ADIL pour pigeons" aria-label="Agrandir l'image : Aliment ADIL pour pigeons">
+            <img src="assets/images/gallery/galerie-01.jpg" alt="Sac d'aliment ADIL pour pigeons" width="675" height="900" loading="lazy">
+            <span class="gallery-zoom" aria-hidden="true"><svg class="icon"><use href="#i-search"/></svg></span>
+          </button>
+          <button type="button" class="gallery-item gallery-item--top-b reveal" data-gallery data-caption="Aliment BUNAFAMA volaille" aria-label="Agrandir l'image : Aliment BUNAFAMA volaille">
+            <img src="assets/images/gallery/galerie-04.jpg" alt="Sac d'aliment BUNAFAMA démarrage volaille" width="675" height="900" loading="lazy">
+            <span class="gallery-zoom" aria-hidden="true"><svg class="icon"><use href="#i-search"/></svg></span>
+          </button>
+          <button type="button" class="gallery-item gallery-item--wide reveal" data-gallery data-caption="Mangeoire métallique simple" aria-label="Agrandir l'image : Mangeoire métallique simple">
+            <img src="assets/images/gallery/galerie-09.jpg" alt="Mangeoire métallique simple pour bétail" width="900" height="600" loading="lazy">
+            <span class="gallery-zoom" aria-hidden="true"><svg class="icon"><use href="#i-search"/></svg></span>
+          </button>
+          <button type="button" class="gallery-item gallery-item--tall-right reveal" data-gallery data-caption="Mangeoire métallique démontable" aria-label="Agrandir l'image : Mangeoire métallique démontable">
+            <img src="assets/images/gallery/galerie-08.jpg" alt="Mangeoire métallique démontable jaune" width="675" height="900" loading="lazy">
+            <span class="gallery-zoom" aria-hidden="true"><svg class="icon"><use href="#i-search"/></svg></span>
+          </button>
+        </div>
+
+        <div class="gallery-more" id="gallery-more" hidden>
+          <button type="button" class="gallery-item" data-gallery data-caption="Aliment Bu Dumar pour poussins" aria-label="Agrandir l'image : Aliment Bu Dumar pour poussins">
+            <img src="assets/images/gallery/galerie-03.jpg" alt="Sac d'aliment Bu Dumar pour poussins démarrage" width="675" height="900" loading="lazy">
+            <span class="gallery-zoom" aria-hidden="true"><svg class="icon"><use href="#i-search"/></svg></span>
+          </button>
+          <button type="button" class="gallery-item" data-gallery data-caption="Aliment GIVAFEO démarrage poussin" aria-label="Agrandir l'image : Aliment GIVAFEO démarrage poussin">
+            <img src="assets/images/gallery/galerie-05.jpg" alt="Sac d'aliment GIVAFEO premier âge poussin ponte" width="675" height="900" loading="lazy">
+            <span class="gallery-zoom" aria-hidden="true"><svg class="icon"><use href="#i-search"/></svg></span>
+          </button>
+          <button type="button" class="gallery-item" data-gallery data-caption="Aliment Koudijs Galdus" aria-label="Agrandir l'image : Aliment Koudijs Galdus">
+            <img src="assets/images/gallery/galerie-06.jpg" alt="Sac d'aliment Koudijs Galdus" width="675" height="903" loading="lazy">
+            <span class="gallery-zoom" aria-hidden="true"><svg class="icon"><use href="#i-search"/></svg></span>
+          </button>
+          <button type="button" class="gallery-item" data-gallery data-caption="Aliment ADIL démarrage" aria-label="Agrandir l'image : Aliment ADIL démarrage">
+            <img src="assets/images/gallery/galerie-07.jpg" alt="Sac d'aliment ADIL démarrage pour volaille" width="675" height="901" loading="lazy">
+            <span class="gallery-zoom" aria-hidden="true"><svg class="icon"><use href="#i-search"/></svg></span>
+          </button>
+          <button type="button" class="gallery-item" data-gallery data-caption="Mélasse pour animaux" aria-label="Agrandir l'image : Mélasse pour animaux">
+            <img src="assets/images/gallery/galerie-10.jpg" alt="Bidons jaunes de mélasse pour l'alimentation animale" width="675" height="1464" loading="lazy">
+            <span class="gallery-zoom" aria-hidden="true"><svg class="icon"><use href="#i-search"/></svg></span>
+          </button>
+        </div>
+
+        <div class="gallery-actions">
+          <button type="button" class="btn btn-outline btn-pill" id="gallery-toggle" aria-expanded="false" aria-controls="gallery-more">Voir toute la galerie</button>
+        </div>
+      </div>
+    </section>
+    <!-- ===== CONTACT ===== -->
+    <section class="section contact" id="contact" data-search="section" data-search-title="Contactez C.A.T" data-keywords="téléphone WhatsApp email adresse formulaire réseaux sociaux horaires">
+      <div class="container">
+        <div class="section-head">
+          <h2>Contactez C.A.T</h2>
+          <p class="subtitle">Nous sommes disponibles tous les jours du Lundi au Samedi de 08H00 à 22H00 et le Dimanche de 08H00 à 14H00.</p>
+        </div>
+
+        <div class="cta-banner reveal">
+          <h3>Besoin d'un produit ou d'un conseil pour votre élevage ?</h3>
+          <a href="#formulaire" class="btn btn-orange btn-cta">Contactez C.A.T</a>
+        </div>
+
+        <div class="contact-cards" data-stagger>
+          <div class="contact-card reveal">
+            <h3>Téléphone</h3>
+            <div class="phone-pills">
+              <a class="phone-pill" href="tel:+22370095353"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>70 09 53 53</a>
+              <a class="phone-pill" href="tel:+22370115353"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>70 11 53 53</a>
+            </div>
+          </div>
+
+          <div class="contact-card reveal">
+            <h3>WhatsApp</h3>
+            <p>Discutons directement de votre besoin.</p>
+            <a class="contact-link" href="https://wa.me/22370095353?text=Bonjour%20C.A.T%2C%20je%20souhaite%20discuter%20de%20mon%20besoin." target="_blank" rel="noopener">
+              <span class="social-ico social-ico--wa" aria-hidden="true"><svg class="icon icon--solid"><use href="#i-whatsapp"/></svg></span>
+              Ouvrir WhatsApp
+            </a>
+          </div>
+
+          <div class="contact-card reveal">
+            <h3>Réseaux sociaux</h3>
+            <div class="social-links">
+              <a class="social-link" href="https://www.facebook.com/share/1AQDLGYbHY/?mibextid=wwXIfr" target="_blank" rel="noopener">
+                <span class="social-ico social-ico--fb" aria-hidden="true"><svg class="icon icon--solid"><use href="#i-facebook"/></svg></span>
+                C.A.T-Mali
+              </a>
+              <a class="social-link" href="https://www.tiktok.com/@tangaracat?_r=1&_t=ZS-9CPkeI0Uu1J" target="_blank" rel="noopener">
+                <span class="social-ico social-ico--tt" aria-hidden="true"><svg class="icon icon--solid"><use href="#i-tiktok"/></svg></span>
+                Tangara C.A.T
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-frame reveal" id="formulaire">
+          <div class="form-card">
+            <h3>Nous Contacter</h3>
+            <p class="form-subtitle">Formulaire</p>
+
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="field">
+                <label class="sr-only" for="name">Nom ou prénom</label>
+                <svg class="icon field-icon" aria-hidden="true"><use href="#i-user"/></svg>
+                <input type="text" id="name" name="name" placeholder="Entrez votre nom" autocomplete="name" required aria-describedby="name-error">
+                <p class="field-error" id="name-error"></p>
+              </div>
+
+              <div class="field">
+                <label class="sr-only" for="contact-info">Adresse email ou numéro de téléphone</label>
+                <svg class="icon field-icon" aria-hidden="true"><use href="#i-mail"/></svg>
+                <input type="text" id="contact-info" name="contact" placeholder="Entrez une adresse email ou un numéro de téléphone valide" autocomplete="email" required aria-describedby="contact-error">
+                <p class="field-error" id="contact-error"></p>
+              </div>
+
+              <div class="field">
+                <label class="sr-only" for="message">Votre message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Taper votre message" required aria-describedby="message-error"></textarea>
+                <p class="field-error" id="message-error"></p>
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-yellow btn-submit">Soumettre</button>
+              </div>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/images/logo-cat.png" alt="Logo C.A.T – Commerce Aliment Tangara" width="1000" height="348" loading="lazy">
+          <p>C.A.T : Commerce Aliment Tangara, votre partenaire de confiance pour la réussite de votre élevage.</p>
+          <div class="footer-socials">
+            <a class="footer-soc footer-soc--wa" href="https://wa.me/22370095353" target="_blank" rel="noopener" aria-label="WhatsApp C.A.T">
+              <svg class="icon icon--solid" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+            </a>
+            <a class="footer-soc footer-soc--fb" href="https://www.facebook.com/share/1AQDLGYbHY/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook C.A.T-Mali">
+              <svg class="icon icon--solid" aria-hidden="true"><use href="#i-facebook"/></svg>
+            </a>
+            <a class="footer-soc footer-soc--tt" href="https://www.tiktok.com/@tangaracat?_r=1&_t=ZS-9CPkeI0Uu1J" target="_blank" rel="noopener" aria-label="TikTok Tangara C.A.T">
+              <svg class="icon icon--solid" aria-hidden="true"><use href="#i-tiktok"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <nav class="footer-col" aria-label="Navigation du pied de page">
+          <h3 class="footer-title">Navigation</h3>
+          <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#a-propos">À propos</a></li>
+            <li><a href="#produits">Nos produits</a></li>
+            <li><a href="#services">Nos services</a></li>
+            <li><a href="#points-de-vente">Nos points de ventes</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Informations du pied de page">
+          <h3 class="footer-title">Informations</h3>
+          <ul>
+            <li><a href="#conseils">Conseils et actualités</a></li>
+            <li><a href="#galerie">Galerie</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col footer-contacts">
+          <h3 class="footer-title">Contacts</h3>
+          <ul>
+            <li><a href="tel:+22370095353">70 09 53 53</a></li>
+            <li><a href="tel:+22370115353">70 11 53 53</a></li>
+            <li><a href="https://wa.me/22370095353" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="mailto:catcommunity9443@gmail.com">catcommunity9443@gmail.com</a></li>
+            <li>Bamako, Mali</li>
+          </ul>
+          <p class="footer-hours">Ouvert de 08H00 à 22H00</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year">2027</span> C.A.T : Commerce Aliment Tangara. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Retour en haut -->
+  <button type="button" class="to-top" id="to-top" aria-label="Retour en haut de la page">
+    <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg>
+  </button>
+
+  <!-- Lightbox galerie -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galerie d'images" aria-hidden="true">
+    <button type="button" class="lightbox-btn lightbox-close" aria-label="Fermer la galerie">
+      <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+    </button>
+    <button type="button" class="lightbox-btn lightbox-prev" aria-label="Image précédente">
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img class="lightbox-img" alt="">
+      <figcaption class="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-btn lightbox-next" aria-label="Image suivante">
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg>
+    </button>
+    <span class="lightbox-counter" aria-live="polite"></span>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
