@@ -56,9 +56,9 @@ Ces éléments sont des **espaces réservés** repris de la maquette ou à confi
 
 | Élément | Valeur actuelle | Où modifier |
 |---|---|---|
-| E-mail | `contact@cat-mali.com` (provisoire) | `index.html` (footer) et `CONTACT_EMAIL` dans `js/main.js` |
-| Facebook | `https://www.facebook.com/C.A.T-Mali` | `index.html` (section Contact + footer) |
-| TikTok | `https://www.tiktok.com/@tangara.cat` | `index.html` (section Contact + footer) |
+| E-mail | `catcommunity9443@gmail.com` (provisoire) | `index.html` (footer) et `CONTACT_EMAIL` dans `js/main.js` |
+| Facebook | `https://www.facebook.com/share/1AQDLGYbHY/?mibextid=wwXIfr` | `index.html` (section Contact + footer) |
+| TikTok | `https://www.tiktok.com/@tangaracat?_r=1&_t=ZS-9CPkeI0Uu1J` | `index.html` (section Contact + footer) |
 | Liens Google Maps | recherche par nom de quartier + « Bamako, Mali » | `index.html` (section Nos points de ventes) |
 | Numéro WhatsApp | 70 09 53 53 (`https://wa.me/22370095353`) | `WHATSAPP_NUMBER` dans `js/main.js` et liens `wa.me` dans `index.html` |
 
