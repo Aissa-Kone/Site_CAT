@@ -643,7 +643,7 @@
   const contactInput = $('#contact-info');
   const form = $('#contact-form');
   const formStatus = $('#form-status');
-  const EMAIL_ENTREPRISE = 'catcommunity9443@gmail.com';
+  const EMAIL_ENTREPRISE = 'cat-mali.705353@cat-mali.com';
   const PREFILL_PREFIX = 'Bonjour C.A.T, je suis intéressé(e) par votre service';
 
   $$('[data-prefill]').forEach((trigger) => {
@@ -660,12 +660,13 @@
     });
   });
 
-  /* ------------------------------------------------------------------------
-     Formulaire de contact (validation + envoi WhatsApp / e-mail)
+    /* ------------------------------------------------------------------------
+     Formulaire de contact (validation + envoi Web3Forms)
      ------------------------------------------------------------------------ */
   if (form && nameInput && contactInput && messageInput) {
     const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
     const PHONE_RE = /^\+?\d{8,15}$/;
+    const submitBtn = $('.btn-submit', form);
 
     function setFieldError(input, message) {
       const field = input.closest('.field');
@@ -692,7 +693,7 @@
       });
     });
 
-    form.addEventListener('submit', (event) => {
+    form.addEventListener('submit', async (event) => {
       event.preventDefault();
 
       const name = nameInput.value.trim();
@@ -727,44 +728,45 @@
         return;
       }
 
-      const bodyText = 'Bonjour C.A.T,\n\nNom : ' + name + '\nContact : ' + contact + '\nMessage : ' + message;
-      const waLink = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(bodyText);
-      const mailLink = 'mailto:' + CONTACT_EMAIL
-        + '?subject=' + encodeURIComponent('Demande de contact - ' + name)
-        + '&body=' + encodeURIComponent(bodyText);
-
-      // Ouvre WhatsApp dans un nouvel onglet (l'utilisateur peut aussi choisir l'e-mail ci-dessous)
-      window.open(waLink, '_blank', 'noopener');
-
-      if (formStatus) {
-        formStatus.innerHTML = '';
-
-        const intro = document.createElement('p');
-        const firstName = name.split(/\s+/)[0];
-        intro.textContent = 'Merci ' + firstName + ' ! Votre message est prêt à être envoyé.';
-        formStatus.appendChild(intro);
-
-        const waAnchor = document.createElement('a');
-        waAnchor.href = waLink;
-        waAnchor.target = '_blank';
-        waAnchor.rel = 'noopener';
-        waAnchor.textContent = 'Envoyer sur WhatsApp';
-        formStatus.appendChild(waAnchor);
-
-        formStatus.appendChild(document.createTextNode(' · '));
-
-        const mailAnchor = document.createElement('a');
-        mailAnchor.href = mailLink;
-        mailAnchor.textContent = 'Envoyer par e-mail';
-        formStatus.appendChild(mailAnchor);
-
-        formStatus.classList.add('is-visible');
-        formStatus.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'nearest' });
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Envoi en cours...';
       }
 
-      form.reset();
+      try {
+        const formData = new FormData(form);
+        const response = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          body: formData
+        });
+        const result = await response.json();
+
+        if (result.success) {
+          const firstName = name.split(/\s+/)[0];
+          if (formStatus) {
+            formStatus.textContent = 'Merci ' + firstName + ' ! Votre message a bien été envoyé à C.A.T.';
+            formStatus.classList.add('is-visible');
+            formStatus.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'nearest' });
+          }
+          form.reset();
+        } else {
+          throw new Error(result.message || 'Erreur lors de l’envoi');
+        }
+      } catch (error) {
+        if (formStatus) {
+          formStatus.textContent = 'Une erreur est survenue. Veuillez réessayer ou appeler le 70 09 53 53.';
+          formStatus.classList.add('is-visible');
+        }
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Soumettre';
+        }
+      }
     });
   }
+
+
 
   /* ------------------------------------------------------------------------
      Navigation active (scrollspy)
