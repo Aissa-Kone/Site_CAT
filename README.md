@@ -46,7 +46,7 @@ Site-CAT/
 Sans serveur d'envoi d'e-mails, le formulaire est **fonctionnel côté navigateur** :
 
 1. Il vérifie le nom, le contact (e-mail **ou** numéro de téléphone) et le message, avec messages d'erreur en français.
-2. À la soumission valide, il ouvre WhatsApp avec le message pré-rempli vers le **70 09 53 53** et affiche aussi deux liens : « Envoyer sur WhatsApp » et « Envoyer par e-mail » (vers `catcommunity9443@gmail.com`).
+2. À la soumission valide, il ouvre WhatsApp avec le message pré-rempli vers le **70 09 53 53** et affiche aussi deux liens : « Envoyer sur WhatsApp » et « Envoyer par e-mail » (vers `cat-mali.705353@cat-mali.com`).
 
 Pour brancher un vrai envoi serveur plus tard (Formspree, EmailJS, script PHP…), il suffit de modifier le gestionnaire `submit` de `#contact-form` dans `js/main.js`.
 
@@ -56,7 +56,7 @@ Ces éléments sont des **espaces réservés** repris de la maquette ou à confi
 
 | Élément | Valeur actuelle | Où modifier |
 |---|---|---|
-| E-mail | `catcommunity9443@gmail.com`  | `index.html` (footer) et `CONTACT_EMAIL` dans `js/main.js` |
+| E-mail | `cat-mali.705353@cat-mali.com`  | `index.html` (footer) et `CONTACT_EMAIL` dans `js/main.js` |
 | Facebook | `https://www.facebook.com/share/1AQDLGYbHY/?mibextid=wwXIfr` | `index.html` (section Contact + footer) |
 | TikTok | `https://www.tiktok.com/@tangaracat?_r=1&_t=ZS-9CPkeI0Uu1J` | `index.html` (section Contact + footer) |
 | Liens Google Maps | le lien de chaque point disponible sur le site | `index.html` (section Nos points de ventes) |

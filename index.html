@@ -372,6 +372,25 @@
           </article>
         </div>
 
+        <div class="categories-grid" data-stagger>
+          <article class="category-card reveal">
+            <img src="assets/images/products/son-de-mais.png" alt="stock de son de mais" width="900" height="1175" loading="lazy">
+            <h3>Son de mais</h3>
+          </article>
+          <article class="category-card reveal">
+            <img src="assets/images/products/son-de-ble.jpeg" alt="stock de son de ble" width="900" height="1601" loading="lazy">
+            <h3>Son de blé</h3>
+          </article>
+          <article class="category-card reveal">
+            <img src="assets/images/products/son-de-riz.png" alt="stock de son de riz" width="900" height="641" loading="lazy">
+            <h3>Son de riz</h3>
+          </article>
+          <article class="category-card reveal">
+            <img src="assets/images/products/tourteau-de-coton.png" alt="stock de tourteau de coton" width="900" height="810" loading="lazy">
+            <h3>Tourteau de coton</h3>
+          </article>
+        </div>
+
        
       </div>
     </section>
@@ -670,23 +689,24 @@
               <div class="field" style="margin-bottom: 16px;">
                 <label class="sr-only" for="name">Nom ou prénom</label>
                 <svg class="icon field-icon" aria-hidden="true"><use href="#i-user"/></svg>
-                <input type="text" id="name" name="name" placeholder="Entrez votre nom" autocomplete="name" required aria-describedby="name-error">
+                <input type="text" id="name" name="name" minlength="4" maxlength="50" placeholder="Entrez votre nom" autocomplete="name" required aria-describedby="name-error">
                 <p class="field-error" id="name-error"></p>
               </div>
 
               <div class="field" style="margin-bottom: 16px;">
                 <label class="sr-only" for="contact-info">Adresse email ou numéro de téléphone</label>
                 <svg class="icon field-icon" aria-hidden="true"><use href="#i-mail"/></svg>
-                <input type="text" id="contact-info" name="contact" placeholder="Entrez une adresse email ou un numéro de téléphone valide" autocomplete="email" required aria-describedby="contact-error">
+                <input type="text" id="contact-info" name="contact" maxlength="30" placeholder="Entrez une adresse email ou un numéro de téléphone valide" autocomplete="email" required aria-describedby="contact-error">
                 <p class="field-error" id="contact-error"></p>
               </div>
 
               <div class="field" style="margin-bottom: 16px;">
                 <label class="sr-only" for="message">Votre message</label>
-                <textarea id="message" name="message" rows="5" placeholder="Taper votre message" required aria-describedby="message-error"></textarea>
+                <textarea id="message" name="message" rows="5" minlength="10" maxlength="1000" placeholder="Taper votre message" required aria-describedby="message-error"></textarea>
                 <p class="field-error" id="message-error"></p>
               </div>
 
+              <div class="h-captcha" data-captcha="true" data-lang="fr"></div>
               <div class="form-submit-row">
                 <button type="submit" class="btn btn-yellow btn-submit">Soumettre</button>
               </div>
@@ -705,7 +725,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <img src="assets/images/logo-cat.png" alt="Logo C.A.T – Commerce Aliment Tangara" width="1000" height="348" loading="lazy">
-          <p>C.A.T : Commerce Aliment Tangara, votre partenaire de confiance pour la réussite de votre élevage.</p>
+          <p>C.A.T : Commerce Aliment Tangaraka, votre partenaire de confiance pour la réussite de votre élevage.</p>
           <div class="footer-socials">
             <a class="footer-soc footer-soc--wa" href="https://wa.me/22370095353" target="_blank" rel="noopener" aria-label="WhatsApp C.A.T">
               <svg class="icon icon--solid" aria-hidden="true"><use href="#i-whatsapp"/></svg>
@@ -745,7 +765,7 @@
             <li><a href="tel:+22370095353">70 09 53 53</a></li>
             <li><a href="tel:+22370115353">70 11 53 53</a></li>
             <li><a href="https://wa.me/22370095353" target="_blank" rel="noopener">WhatsApp</a></li>
-            <li><a href="mailto:catcommunity9443@gmail.com">catcommunity9443@gmail.com</a></li>
+            <li><a href="mailto:cat-mali.705353@cat-mali.com">cat-mali.705353@cat-mali.com</a></li>
             <li>Bamako, Mali</li>
           </ul>
           <p class="footer-hours">Ouvert de 08H00 à 22H00</p>
@@ -782,6 +802,10 @@
   </div>
 
   <script src="js/main.js?v=5"></script>
+
+  <script src="https://web3forms.com/client/script.js" async defer></script>
+
+  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2eb356df4c744f6687b92b2d6b43f9a9"}'></script>
 
 </body>
 </html>

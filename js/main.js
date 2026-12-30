@@ -693,6 +693,10 @@
       });
     });
 
+    nameInput.addEventListener('input', () => {
+      nameInput.value = nameInput.value.replace(/[^\p{L}\p{M}' ’-]/gu, '');
+    });
+
     form.addEventListener('submit', async (event) => {
       event.preventDefault();
 
@@ -701,8 +705,8 @@
       const message = messageInput.value.trim();
       let firstInvalid = null;
 
-      if (!name) {
-        setFieldError(nameInput, 'Veuillez entrer votre nom ou prénom.');
+      if (!/^(?=.*\p{L})[\p{L}\p{M}' ’-]{2,50}$/u.test(name)) {
+        setFieldError(nameInput, 'Entrez un nom de 4 à 50 lettres, pas chiffres.');
         firstInvalid = firstInvalid || nameInput;
       }
       if (!contact) {
@@ -717,14 +721,21 @@
           firstInvalid = firstInvalid || contactInput;
         }
       }
-      if (!message) {
-        setFieldError(messageInput, 'Veuillez taper votre message.');
+      if (message.length < 10 || message.length > 1000) {
+        setFieldError(messageInput, 'Votre message doit contenir entre 10 et 1000 caractères.');
         firstInvalid = firstInvalid || messageInput;
       }
 
       if (firstInvalid) {
         if (formStatus) formStatus.classList.remove('is-visible');
         firstInvalid.focus();
+        return;
+      }
+
+      const captcha = form.querySelector('[name="h-captcha-response"]');
+      if (!captcha || !captcha.value) {
+        formStatus.textContent = 'Veuillez cocher la case ci-dessus avant d’envoyer.';
+        formStatus.classList.add('is-visible');
         return;
       }
 
@@ -762,6 +773,7 @@
           submitBtn.disabled = false;
           submitBtn.textContent = 'Soumettre';
         }
+        if (window.hcaptcha) window.hcaptcha.reset();
       }
     });
   }
